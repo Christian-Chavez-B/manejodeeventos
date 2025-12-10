@@ -1,0 +1,35 @@
+.title{
+    background-color: aqua;
+    display: inline;
+}
+
+[data-id="cuadro-luz"] {
+    width: 150px;
+    height: 150px;
+    background-color: black; /* color inicial */
+    border-radius: 50px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.switch{
+    display: flex;
+    flex-direction: column;
+}
+
+[data-id="btn-encender"]{
+    background-color: rgb(15, 15, 112);
+    color: white;
+    width: 150px;
+    height: 40px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+[data-id="btn-apagar"]{
+    background-color: rgb(218, 21, 31);
+    color: rgb(15, 12, 12);
+    width: 150px;
+    height: 40px;
+    border-radius: 8px;
+}
